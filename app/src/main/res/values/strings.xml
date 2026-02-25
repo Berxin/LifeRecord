@@ -1,0 +1,48 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name">生活记录</string>
+    <string name="record_detail">记录详情</string>
+    <string name="add_record">添加记录</string>
+    <string name="network_sharing">网络共享</string>
+    <string name="shared_records">共享记录</string>
+    
+    <string name="no_description">暂无描述</string>
+    <string name="no_records">暂无记录</string>
+    <string name="no_records_hint">点击下方按钮添加第一条记录</string>
+    
+    <string name="take_photo">拍照</string>
+    <string name="pick_image">从相册选择</string>
+    <string name="description">描述</string>
+    <string name="description_hint">记录这一刻的心情…</string>
+    <string name="save">保存</string>
+    <string name="save_failed">保存失败</string>
+    <string name="please_add_photo">请先添加照片</string>
+    
+    <string name="delete_record">删除记录</string>
+    <string name="delete_record_message">确定要删除这条记录吗？</string>
+    <string name="delete">删除</string>
+    
+    <string name="permission_denied">权限被拒绝</string>
+    
+    <string name="discover_devices">发现设备</string>
+    <string name="scanning">正在扫描…</string>
+    <string name="no_devices_found">未发现其他设备</string>
+    <string name="local_ip">本机IP: %s</string>
+    
+    <string name="request_access">请求访问</string>
+    <string name="view_shared_records">查看共享记录</string>
+    <string name="access_request_sent">访问请求已发送</string>
+    <string name="access_request_failed">访问请求发送失败</string>
+    
+    <string name="access_request_title">访问请求</string>
+    <string name="user_wants_access">%s 想要访问您的记录</string>
+    <string name="approve">同意</string>
+    <string name="reject">拒绝</string>
+    <string name="access_approved">已同意访问</string>
+    <string name="access_rejected">已拒绝访问</string>
+    
+    <string name="set_your_name">设置您的名称</string>
+    <string name="your_name">您的名称</string>
+    <string name="settings">设置</string>
+    
+    <string name="add_photo">添加照片</string>
+</resources>

@@ -24,6 +24,6 @@ enum class AccessStatus {
 data class AccessPermission(
     val userId: String,
     val userName: String,
-    val grantedAt: Long,
+    var grantedAt: Long,
     var isActive: Boolean = true
 )

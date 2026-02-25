@@ -15,6 +15,8 @@ import kotlinx.coroutines.*
 import kotlinx.coroutines.channels.Channel
 import kotlinx.coroutines.channels.consumeEach
 import okhttp3.*
+import okhttp3.MediaType.Companion.toMediaType
+import okhttp3.RequestBody.Companion.toRequestBody
 import okhttp3.sse.EventSource
 import okhttp3.sse.EventSourceListener
 import okhttp3.sse.EventSources
@@ -124,10 +126,11 @@ class NetworkService(
             val path = parts[1]
             
             // Read headers
-            var line: String?
             val headers = mutableMapOf<String, String>()
-            while (input.readLine().also { line = it }?.isNotEmpty() == true) {
-                val headerParts = line!!.split(": ", limit = 2)
+            while (true) {
+                val line = input.readLine() ?: break
+                if (line.isEmpty()) break
+                val headerParts = line.split(": ", limit = 2)
                 if (headerParts.size == 2) {
                     headers[headerParts[0]] = headerParts[1]
                 }
@@ -340,10 +343,7 @@ class NetworkService(
                 timestamp = System.currentTimeMillis()
             )
             
-            val requestBody = RequestBody.create(
-                MediaType.parse("application/json"),
-                gson.toJson(request)
-            )
+            val requestBody = gson.toJson(request).toRequestBody("application/json".toMediaType())
             
             val httpRequest = Request.Builder()
                 .url("http://${user.ipAddress}:${user.port}/request-access")
